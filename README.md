@@ -1,4 +1,4 @@
-# DuoDev
+# DuoOrb
 
 Proyecto de investigación sobre el uso de IA en un juego. Escrito en C++20 con CMake.
 
@@ -8,4 +8,4 @@ Proyecto de investigación sobre el uso de IA en un juego. Escrito en C++20 con 
 
     cmake -S . -B build
     cmake --build build --config Release
-    build/Release/duodev.exe
+    build/Release/duoorb.exe
